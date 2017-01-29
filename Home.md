@@ -5,7 +5,7 @@
 # ローカライズ環境
 ## 使用ツール
 翻訳には sseTranslator を使用した。また推奨する。<br>
-espファイルなら以前のTesVTranslatorでも問題ないが、pexファイルのローカライズはTesVTranslatorだと非常に大変なので。<br>
+espファイルなら以前のTesVTranslatorでも問題ないが、pexのローカライズはTesVTranslatorだと非常に大変なので。<br>
 （pexのローカライズの項に記載する）
 
 ## ローカライズ元
@@ -14,8 +14,7 @@ espファイルなら以前のTesVTranslatorでも問題ないが、pexファイ
 * BSA Legendary Edition: esp+bsaのみの2ファイル構成
 * Legendary Edition Loose Files: esp+pexの数百ファイル構成
 
-ローカライズの観点ではespはどちらにもあるが、pexの翻訳はLoose Files版でないと配布が難しい。<br>
-そのためLoose Files版を元にローカライズを行った。
+pexの翻訳はLoose Files版でないと配布が難しい。そのためLoose Files版を元にローカライズを行った。
 
 # ローカライズ: *.esp
 Dataフォルダ直下のSleepingDangers-SandsofTime.espの1ファイルのみ。<br>
