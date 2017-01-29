@@ -50,11 +50,11 @@ sseTranslatorの「Pex解析」でのローカライズ判断は以下のよう�
 ## メッセージ系 (## 安全)
 [参考: Papyrus による世界の創造 - Skyrim MOD 制作](http://www.ownway.info/Papyrus/memo/debug)
 
-* debug.Notification("Target is not valid for Controlling")
+* `debug.Notification("Target is not valid for Controlling")`
  * 画面左上に流れるメッセージ。編集してOK。
-* debug.MessageBox("You have disarmed the trap.")
+* `debug.MessageBox("You have disarmed the trap.")`
  * 画面の真ん中に出てくるOKを押すまでゲームが止まるダイアログ。編集してOK。
-* debug.Trace("We were opened by the player", 0)
+* `debug.Trace("We were opened by the player", 0)`
  * ゲームには出て来ないログ。翻訳不要。
 
 ## プログラムパラメータ系（危険！）
