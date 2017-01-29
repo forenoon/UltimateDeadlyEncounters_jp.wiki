@@ -5,7 +5,8 @@
 # ローカライズ環境
 ## 使用ツール
 翻訳には sseTranslator を使用した。また推奨する。<br>
-espファイルなら以前のTesVTranslatorでも問題ないが、pexファイルのローカライズはTesVTranslatorだと非常に大変なので。
+espファイルなら以前のTesVTranslatorでも問題ないが、pexファイルのローカライズはTesVTranslatorだと非常に大変なので。<br>
+（pexのローカライズの項に記載する）
 
 ## ローカライズ元
 2017/1/30現在のver27.2では、UDEは配布形態が2種類ある。
