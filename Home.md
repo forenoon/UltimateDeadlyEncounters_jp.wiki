@@ -47,11 +47,12 @@ Data/scriptsフォルダ直下に他のMODを含めて多数のpexが配置さ�
 
 sseTranslatorの「Pex解析」でのローカライズ判断は以下のように行った。
 
-## メッセージ系 (## 安全)
+## メッセージ系 (安全)
 [参考: Papyrus による世界の創造 - Skyrim MOD 制作](http://www.ownway.info/Papyrus/memo/debug)
 
 * `debug.Notification("Target is not valid for Controlling")`
  * 画面左上に流れるメッセージ。編集してOK。
+ * ただしMODのシステムメッセージは翻訳すると困った時に検索できなくなる。**手順の説明でないものは非推奨とする。**
 * `debug.MessageBox("You have disarmed the trap.")`
  * 画面の真ん中に出てくるOKを押すまでゲームが止まるダイアログ。編集してOK。
 * `debug.Trace("We were opened by the player", 0)`
